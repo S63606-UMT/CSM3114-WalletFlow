@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120813770184",
+    "project_id": "walletflow-10333",
+    "storage_bucket": "walletflow-10333.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120813770184:android:aa3e920be06e5c6da45cfd",
+        "android_client_info": {
+          "package_name": "com.example.wallet_flow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHdJdlxusn5dUN1vOqXIBbNPxXIHYlMl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
